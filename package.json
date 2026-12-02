@@ -1,0 +1,13 @@
+{
+  "name": "full-stack-02",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix fullstact-NodeJs start",
+    "dev": "npm --prefix fullstact-NodeJs run dev"
+  },
+  "dependencies": {
+    "express-winston": "^4.2.0",
+    "winston": "^3.17.0"
+  }
+}

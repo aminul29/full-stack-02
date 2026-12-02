@@ -2,9 +2,10 @@ POST http://localhost:3001/tasks
 Content-Type: application/json
 
 {
-    "title": "November 11th",
+    "title": "Task with an user",
     "dueDate": "2023-11-11T00:00:00.000Z",
     "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
-    "priority": "",
-    "status": ""
+    "priority": "normal",
+    "status": "todo",
+    "user": "68bee125fdc257096e735189"
 }

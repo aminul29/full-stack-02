@@ -10,6 +10,7 @@ const createTaskValidator = [
     body("description", "The description cannot be more than 500 characters").isLength({max: 500}),
     body("status", "The status cannot be empty").notEmpty().isIn(["todo", "inProgress", "completed"]),
     body("priority", "The priority cannot be empty").notEmpty().isIn(["low", "normal", "high"]),
+    body("user", "The user cannot be empty").notEmpty().isMongoId()
 ]
 
 module.exports = createTaskValidator

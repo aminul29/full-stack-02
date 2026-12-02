@@ -28,15 +28,7 @@ const userSchema = new Schema({
     },
     password: {
         type: String,
-        required: [true, "User Password is required"],
-        minlength: [6, "User password must be at least 6 characters"],
-        maxlength: [100, "User password cannot be more than 100 characters"],
-        validate: {
-            validator: function (password){
-                return /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/.test(password);
-            },
-            message: () => "User password must contain at least one letter and one number",
-        }
+        required: [true, "User Password is required"]
     },
 });
 
